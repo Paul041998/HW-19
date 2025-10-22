@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Wars Explorer</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Star Wars Explorer</h1>
+    </header>
+
+    <main class="grid-container">
+      <section class="column" data-type="people">
+        <h2>Characters</h2>
+        <ul class="list people-list"></ul>
+        <button class="loadMore" data-type="people">Load more</button>
+      </section>
+
+      <section class="column" data-type="planets">
+        <h2>Planets</h2>
+        <ul class="list planets-list"></ul>
+        <button class="loadMore" data-type="planets">Load more</button>
+      </section>
+
+      <section class="column" data-type="starships">
+        <h2>Starships</h2>
+        <ul class="list starships-list"></ul>
+        <button class="loadMore" data-type="starships">Load more</button>
+      </section>
+    </main>
+
+    <div class="details hidden"></div>
+
+    <script src="src/main.js"></script>
+  </body>
+</html>
